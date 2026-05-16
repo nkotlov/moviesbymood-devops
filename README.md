@@ -18,7 +18,7 @@ MoviesByMood — веб-приложение на Spring Boot для подбо�
 
 ## Используемые технологии
 
-- Java 20
+- Java 20/21
 - Spring Boot
 - Maven
 - PostgreSQL
